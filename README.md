@@ -4,7 +4,7 @@ Este es un sistema de comercio electrónico por consola desarrollado en Java. Pe
 
 ## 🚀 Requisitos y Ejecución
 1. Tener instalado **Java 17** o superior.
-2. Clonar el repositorio: `git clone https://github.com/TU_USUARIO/ecommerce-cli-m4.git`
+2. Clonar el repositorio: `git clone https://github.com/crmago/ecommerce-cli-m4.git
 3. Compilar: `javac -d bin src/**/*.java`
 4. Ejecutar: `java -cp bin ui.Main`
 
